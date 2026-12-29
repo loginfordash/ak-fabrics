@@ -1,0 +1,9 @@
+.announcement-bar {
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: var(--font-size-xs);
+  letter-spacing: var(--letter-spacing-label);
+  text-transform: uppercase;
+  text-align: center;
+  padding: var(--space-2) var(--space-4);
+}

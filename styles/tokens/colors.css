@@ -1,0 +1,13 @@
+:root {
+  --color-bg: #faf8f4;
+  --color-surface: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #6b6b6b;
+  --color-border: #e5e2dc;
+  --color-accent: #a8442a;
+  --color-accent-hover: #8f3822;
+  --color-focus: #a8442a;
+  --color-danger: #b3261e;
+  --color-overlay: rgba(26, 26, 26, 0.45);
+  --color-fallback: #e8e4dc;
+}

@@ -1,0 +1,17 @@
+@media (min-width: 960px) {
+  .hero__content {
+    padding-right: var(--space-6);
+  }
+}
+
+.featured {
+  padding-block: var(--space-9);
+  border-top: var(--border-hairline);
+}
+
+.featured__head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}

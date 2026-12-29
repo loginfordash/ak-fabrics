@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop — AK Fabrics</title>
+  <meta name="description" content="Shop AK Fabrics — men, women, unisex." />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement-bar" data-module="announcement-bar" role="region" aria-label="Announcement"></div>
+
+  <header class="site-header" data-module="header">
+    <div class="container site-header__inner">
+      <button class="icon-button" type="button" data-open="mobile-nav" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="site-header__brand" href="index.html" data-header-brand>AK Fabrics</a>
+      <nav class="site-header__nav" aria-label="Primary">
+        <a href="shop.html?category=men">Men</a>
+        <a href="shop.html?category=women">Women</a>
+        <a href="shop.html?category=unisex">Unisex</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="site-header__actions">
+        <button class="icon-button" type="button" data-open="search" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-button" type="button" data-open="cart" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 8h12l-1 11H7L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header">
+      <div class="container">
+        <span class="label">Shop</span>
+        <h1 class="page-header__title">All pieces</h1>
+      </div>
+    </section>
+
+    <section class="shop">
+      <div class="container">
+        <div class="filter-bar" data-module="filter-bar"></div>
+        <div class="product-grid" data-module="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-module="footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__brand" data-footer-brand>AK Fabrics</div>
+      </div>
+      <div class="site-footer__cols">
+        <div class="site-footer__col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="shop.html?category=men">Men</a></li>
+            <li><a href="shop.html?category=women">Women</a></li>
+            <li><a href="shop.html?category=unisex">Unisex</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Info</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#" data-footer-email>hello@akfabrics.example</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container site-footer__bottom">
+      &copy; <span data-footer-year>2026</span> AK Fabrics.
+    </div>
+  </footer>
+
+  <nav class="mobile-nav" data-module="mobile-nav" data-open="false" aria-label="Mobile">
+    <div class="mobile-nav__header">
+      <span class="site-header__brand">AK Fabrics</span>
+      <button class="icon-button" type="button" data-close="mobile-nav" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-nav__list" data-mobile-nav-list></div>
+  </nav>
+
+  <div class="drawer" data-module="cart-drawer" data-open="false" role="dialog" aria-modal="true" aria-label="Cart">
+    <div class="drawer__overlay"></div>
+    <aside class="drawer__panel">
+      <div class="drawer__header">
+        <h2 class="drawer__title">Cart</h2>
+        <button class="icon-button" type="button" data-close="cart" aria-label="Close cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body">
+        <div class="empty-state">
+          <div class="empty-state__title">Your cart is empty.</div>
+          <p class="empty-state__text">Add a piece from the shop to begin.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="drawer" data-module="product-drawer" data-open="false" role="dialog" aria-modal="true" aria-label="Product">
+    <div class="drawer__overlay"></div>
+    <aside class="drawer__panel product-drawer__panel">
+      <div class="drawer__header">
+        <h2 class="drawer__title">Product</h2>
+        <button class="icon-button" type="button" data-close="product" aria-label="Close product">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body">
+        <div class="empty-state">
+          <div class="empty-state__title">Nothing selected.</div>
+          <p class="empty-state__text">Choose a product to see details.</p>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="search-overlay" data-module="search-overlay" data-open="false" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="search-overlay__overlay"></div>
+    <div class="search-overlay__panel">
+      <div class="search-overlay__header">
+        <input type="search" class="search-overlay__input" placeholder="Search pieces…" aria-label="Search products" data-search-input />
+        <button class="icon-button" type="button" data-close="search" aria-label="Close search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="search-overlay__results" data-search-results></div>
+    </div>
+  </div>
+
+  <script src="data/site.config.js"></script>
+  <script src="data/categories.js"></script>
+  <script src="data/products.js"></script>
+  <script src="data/image-manifest.js"></script>
+  <script src="data/order-handoff.js"></script>
+  <script src="data/catalog.js"></script>
+
+  <script src="scripts/core/events.js"></script>
+  <script src="scripts/core/storage.js"></script>
+  <script src="scripts/core/dom.js"></script>
+  <script src="scripts/core/format.js"></script>
+
+  <script src="scripts/state/cart-store.js"></script>
+  <script src="scripts/state/filter-store.js"></script>
+  <script src="scripts/state/ui-store.js"></script>
+
+  <script src="scripts/services/image-service.js"></script>
+  <script src="scripts/services/search-service.js"></script>
+  <script src="scripts/services/filter-service.js"></script>
+  <script src="scripts/services/order-handoff.js"></script>
+
+  <script src="scripts/utils/lazy-image.js"></script>
+  <script src="scripts/utils/breakpoint.js"></script>
+  <script src="scripts/utils/debounce.js"></script>
+  <script src="scripts/utils/focus-trap.js"></script>
+
+  <script src="scripts/modules/announcement-bar.js"></script>
+  <script src="scripts/modules/header.js"></script>
+  <script src="scripts/modules/mobile-nav.js"></script>
+  <script src="scripts/modules/cart-drawer.js"></script>
+  <script src="scripts/modules/product-drawer.js"></script>
+  <script src="scripts/modules/image-fallback.js"></script>
+  <script src="scripts/modules/footer.js"></script>
+  <script src="scripts/modules/product-card.js"></script>
+  <script src="scripts/modules/product-grid.js"></script>
+  <script src="scripts/modules/filter-bar.js"></script>
+  <script src="scripts/modules/search-overlay.js"></script>
+  <script src="scripts/modules/newsletter.js"></script>
+
+  <script src="scripts/core/app.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

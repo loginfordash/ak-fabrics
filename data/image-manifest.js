@@ -1,0 +1,222 @@
+window.AK_IMAGES = {
+  heroEditorial: {
+    url: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d",
+    params: "w=1200&q=80&auto=format&fit=crop",
+    alt: "Editorial clothing detail in natural light",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "hero"
+  },
+  catMen: {
+    url: "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Men's clothing editorial",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "category-tiles"
+  },
+  catWomen: {
+    url: "https://images.unsplash.com/photo-1483985988355-763728e1935b",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Women's clothing editorial",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "category-tiles"
+  },
+  catUnisex: {
+    url: "https://images.unsplash.com/photo-1523381210434-271e8be1f52b",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Unisex clothing editorial",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "category-tiles"
+  },
+  teeHeavy: {
+    url: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Heavy cotton t-shirt folded",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  shirtLinen: {
+    url: "https://images.unsplash.com/photo-1434389677669-e08b4cac3105",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Washed linen shirt",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  jacketCropped: {
+    url: "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Cropped twill jacket",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  trousersCotton: {
+    url: "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Cotton trousers in a studio",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  bomberJacket: {
+    url: "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Bomber jacket on a hanger",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  crewTee: {
+    url: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Crew neck cotton tee",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  oxfordShirt: {
+    url: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Oxford button-down shirt",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  straightDenim: {
+    url: "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Straight leg raw denim",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  fieldJacket: {
+    url: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Waxed cotton field jacket",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  relaxedTee: {
+    url: "https://images.unsplash.com/photo-1576566588028-4147f3842f27",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Relaxed fit cotton tee",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  merinoSweater: {
+    url: "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Fine gauge merino sweater",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  cardigan: {
+    url: "https://images.unsplash.com/photo-1618354691373-d851c5c3a990",
+    params: "w=800&q=80&auto=format&fit=crop",
+    alt: "Button front cardigan",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "4 / 5",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "product-card"
+  },
+  fabricTexture: {
+    url: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e",
+    params: "w=900&q=80&auto=format&fit=crop",
+    alt: "Close-up of woven fabric",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "story-strip"
+  },
+  look1: {
+    url: "https://images.unsplash.com/photo-1469334031218-e382a71b716b",
+    params: "w=900&q=80&auto=format&fit=crop",
+    alt: "Editorial look one",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "lookbook"
+  },
+  look2: {
+    url: "https://images.unsplash.com/photo-1496747611176-843222e1e57c",
+    params: "w=700&q=80&auto=format&fit=crop",
+    alt: "Editorial look two",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "lookbook"
+  },
+  look3: {
+    url: "https://images.unsplash.com/photo-1479064555552-3ef4979f8908",
+    params: "w=700&q=80&auto=format&fit=crop",
+    alt: "Editorial look three",
+    credit: "Unsplash",
+    license: "Unsplash",
+    aspectRatio: "3 / 4",
+    fallback: "#e8e4dc",
+    cors: "anonymous",
+    module: "lookbook"
+  }
+};

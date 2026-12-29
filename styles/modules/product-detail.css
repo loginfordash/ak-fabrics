@@ -1,0 +1,77 @@
+.product-detail__image {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--color-fallback);
+  margin-bottom: var(--space-5);
+}
+
+.product-detail__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-detail__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.product-detail__name {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-xl);
+}
+
+.product-detail__price {
+  font-size: var(--font-size-md);
+}
+
+.product-detail__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.product-detail__sizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.size-chip {
+  padding: var(--space-2) var(--space-4);
+  border: var(--border-hairline);
+  border-radius: var(--radius-sm);
+  min-height: 44px;
+  min-width: 44px;
+  font-size: var(--font-size-sm);
+  background: var(--color-bg);
+}
+
+.size-chip.is-active {
+  background: var(--color-text);
+  color: var(--color-bg);
+  border-color: var(--color-text);
+}
+
+.product-detail__qty {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  border: var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: var(--space-1) var(--space-3);
+  width: fit-content;
+  margin-bottom: var(--space-3);
+}
+
+.product-detail__qty button {
+  width: 32px;
+  height: 32px;
+  font-size: var(--font-size-md);
+}
+
+.product-detail__info .btn {
+  width: 100%;
+}
